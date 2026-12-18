@@ -21,7 +21,7 @@ Specialize in **Full-Stack Development**, with a growing passion for AI research
 [![Backend](https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql)](https://skillicons.dev)
 
 ### Tools & Platforms
-[![Tools](https://skillicons.dev/icons?i=xcode,vscode,idea,docker,git)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=vscode,idea,docker,git)](https://skillicons.dev)
 
 ---
 
@@ -45,6 +45,3 @@ A macOS utility that transforms your Mac’s physical notch into a convenient, f
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/y-meng-sea-50476a29a/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white)](https://mengsea-portfolio.vercel.app/)
-
----
-
