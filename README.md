@@ -7,8 +7,6 @@ Specialize in **Full-Stack Development**, with a growing passion for AI research
 - Currently having fun with vibe coding
 - Always experimenting and learning
 
----
-
 ## Tech Stack
 
 ### Languages
@@ -23,8 +21,6 @@ Specialize in **Full-Stack Development**, with a growing passion for AI research
 ### Tools & Platforms
 [![Tools](https://skillicons.dev/icons?i=vscode,idea,docker,git)](https://skillicons.dev)
 
----
-
 ## Hobby Projects
 
 ### API TS
@@ -38,8 +34,6 @@ Personal problem-solving: Simple, clean, minimal note-taking app focused on writ
 ### Notch Hutch
 A macOS utility that transforms your Mac’s physical notch into a convenient, functional space for everyday tasks.
 **Repository:** https://github.com/ymengsea-dev/NotchHutch.git
-
----
 
 ## Connect With Me
 
