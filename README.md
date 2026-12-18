@@ -24,15 +24,18 @@ Specialize in **Full-Stack Development**, with a growing passion for AI research
 ## Hobby Projects
 
 ### API TS
-Project-based learning: A Terminal-Based API Testing Application for Managing and Executing API Test Cases. (Rust | Python)
+Project-based learning: A Terminal-Based API Testing Application for Managing and Executing API Test Cases.
+
 **Repository:** https://github.com/ymengsea-dev/api-testing-sass.git
 
 ### Index 
 Personal problem-solving: Simple, clean, minimal note-taking app focused on writing and organizing notes. No built-in AI features.
+
 **Repository:** https://github.com/ymengsea-dev/index.git
 
 ### Notch Hutch
 A macOS utility that transforms your Mac’s physical notch into a convenient, functional space for everyday tasks.
+
 **Repository:** https://github.com/ymengsea-dev/NotchHutch.git
 
 ## Connect With Me
