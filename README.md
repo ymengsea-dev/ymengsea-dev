@@ -1,10 +1,10 @@
-# Hi I'm Y Mengsea
+# Hi, I'm Y Mengsea
 
 I'm a **Software Engineer**.
-I specialize in **Full-Stack Development**, with a growing passion for AI research and vibe coding stuff.
+Specialize in **Full-Stack Development**, with a growing passion for AI research and vibe coding stuff.
 
 - Researching AI things & building fun side projects
-- Currently have fun with vibe coding
+- Currently having fun with vibe coding
 - Always experimenting and learning
 
 ---
@@ -12,53 +12,39 @@ I specialize in **Full-Stack Development**, with a growing passion for AI resear
 ## Tech Stack
 
 ### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+[![Languages](https://skillicons.dev/icons?i=java,js,ts,swift,python,rust)](https://skillicons.dev)
 
 ### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)](https://skillicons.dev)
 
 ### Backend & Database
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+[![Backend](https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql)](https://skillicons.dev)
 
-### Tools
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![DataGrip](https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Tools & Platforms
+[![Tools](https://skillicons.dev/icons?i=xcode,vscode,idea,docker,git)](https://skillicons.dev)
 
 ---
 
-## Featured Projects
+## Hobby Projects
 
-### 🔹 Spring Boot Microservices Learning
-A self-learning project focused on **deeply understanding Spring Boot microservices architecture**, including service communication, configuration, and best practices.  
-🔗 **Repository:** https://github.com/ymengsea-dev/Spring-Boot-Microservice-Learning.git
+### API TS
+Project-based learning: A Terminal-Based API Testing Application for Managing and Executing API Test Cases. (Rust | Python)
+**Repository:** https://github.com/ymengsea-dev/api-testing-sass.git
 
-### 🔹 RESTful API with Spring Boot & JPA
-A practice project for building **RESTful APIs using Spring Boot and Spring Data JPA**, covering CRUD operations, layered architecture, and database integration.  
-🔗 **Repository:** https://github.com/ymengsea-dev/Rest_API_With_JPA_Full_Version.git
+### Index 
+Personal problem-solving: Simple, clean, minimal note-taking app focused on writing and organizing notes. No built-in AI features.
+**Repository:** https://github.com/ymengsea-dev/index.git
 
-### 🔹 ABA Mobile App UI Clone (iOS)
-A small-scale **iOS UI cloning project inspired by the ABA mobile application**, built to practice Swift, Xcode, and UI layout design.  
-🔗 **Repository:** https://github.com/ymengsea-dev/Homework_ABA_IOS_Y_Meng_Sea.git
-
----
-
-## 🔗 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/y-meng-sea-50476a29a/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/isme_suyu/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ymengsea-portfolio.vercel.app/)
+### Notch Hutch
+A macOS utility that transforms your Mac’s physical notch into a convenient, functional space for everyday tasks.
+**Repository:** https://github.com/ymengsea-dev/NotchHutch.git
 
 ---
 
-⭐️ *Feel free to explore my repositories and projects. I'm always open to learning, collaboration, and new opportunities.*
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/y-meng-sea-50476a29a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white)](https://mengsea-portfolio.vercel.app/)
+
+---
 
